@@ -269,6 +269,12 @@ function handleSubmit() {
   display: flex;
   align-items: center;
   gap: 1.25rem;
+<<<<<<< HEAD
+=======
+  min-width: 0;
+  width: 100%;
+  box-sizing: border-box;
+>>>>>>> 7730c72 (fix:Prasanna Portfolio Mobile View Bugs Fixed and Profile Photo Add)
   transition: all var(--transition-fast);
 }
 
@@ -293,7 +299,12 @@ function handleSubmit() {
   display: flex;
   flex-direction: column;
   gap: 0.2rem;
+<<<<<<< HEAD
   flex-grow: 1;
+=======
+  flex: 1;
+  min-width: 0;
+>>>>>>> 7730c72 (fix:Prasanna Portfolio Mobile View Bugs Fixed and Profile Photo Add)
   overflow: hidden;
 }
 
@@ -321,6 +332,10 @@ function handleSubmit() {
 .card-actions {
   display: flex;
   gap: 0.45rem;
+<<<<<<< HEAD
+=======
+  flex-shrink: 0;
+>>>>>>> 7730c72 (fix:Prasanna Portfolio Mobile View Bugs Fixed and Profile Photo Add)
 }
 
 .action-btn {
@@ -346,6 +361,12 @@ function handleSubmit() {
 /* Contact Form Card */
 .contact-form-card {
   padding: 2.25rem;
+<<<<<<< HEAD
+=======
+  min-width: 0;
+  width: 100%;
+  box-sizing: border-box;
+>>>>>>> 7730c72 (fix:Prasanna Portfolio Mobile View Bugs Fixed and Profile Photo Add)
 }
 
 .form-title {
@@ -412,13 +433,113 @@ function handleSubmit() {
 @media (max-width: 900px) {
   .contact-grid {
     grid-template-columns: 1fr;
+<<<<<<< HEAD
   }
 }
 
 @media (max-width: 600px) {
+=======
+    gap: 1.5rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .contact-grid {
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+    width: 100%;
+    min-width: 0;
+  }
+
+  .contact-info-cards {
+    gap: 0.85rem;
+    width: 100%;
+    min-width: 0;
+  }
+
+  .contact-card {
+    padding: 1rem 1.15rem;
+    gap: 0.85rem;
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .contact-card-icon {
+    width: 40px;
+    height: 40px;
+  }
+
+  .card-label {
+    font-size: 0.7rem;
+  }
+
+  .card-value {
+    font-size: 0.875rem;
+  }
+
+  .card-actions {
+    gap: 0.35rem;
+  }
+
+  .action-btn {
+    width: 30px;
+    height: 30px;
+  }
+
+  .contact-form-card {
+    padding: 1.5rem 1.15rem;
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .form-title {
+    font-size: 1.2rem;
+  }
+
+  .form-subtitle {
+    font-size: 0.85rem;
+    margin-bottom: 1.15rem;
+  }
+
+  .quick-topics {
+    gap: 0.35rem;
+    margin-bottom: 1rem;
+  }
+
+  .topic-pill {
+    font-size: 0.72rem;
+    padding: 0.25rem 0.55rem;
+  }
+
+>>>>>>> 7730c72 (fix:Prasanna Portfolio Mobile View Bugs Fixed and Profile Photo Add)
   .form-row {
     grid-template-columns: 1fr;
     gap: 0;
   }
+<<<<<<< HEAD
+=======
+
+  .form-group {
+    margin-bottom: 0.95rem;
+  }
+
+  .form-control {
+    font-size: 0.9rem;
+    padding: 0.7rem 0.85rem;
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  textarea.form-control {
+    min-height: 95px;
+  }
+
+  .btn.full-width {
+    padding: 0.75rem 1.25rem;
+    font-size: 0.925rem;
+    width: 100%;
+    box-sizing: border-box;
+  }
+>>>>>>> 7730c72 (fix:Prasanna Portfolio Mobile View Bugs Fixed and Profile Photo Add)
 }
 </style>

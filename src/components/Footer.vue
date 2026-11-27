@@ -306,9 +306,40 @@ onUnmounted(() => {
 }
 
 @media (max-width: 800px) {
+<<<<<<< HEAD
   .footer-top {
     grid-template-columns: 1fr;
     gap: 2rem;
+=======
+  .footer {
+    padding: 3.5rem 0 calc(95px + env(safe-area-inset-bottom, 0px)) 0;
+  }
+
+  .footer-top {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    margin-bottom: 2.25rem;
+  }
+
+  .brand-tagline {
+    max-width: 100%;
+    font-size: 0.875rem;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 0.85rem;
+    padding-top: 1.5rem;
+  }
+
+  .back-to-top {
+    bottom: calc(75px + env(safe-area-inset-bottom, 0px));
+    right: 1.25rem;
+    width: 40px;
+    height: 40px;
+>>>>>>> 7730c72 (fix:Prasanna Portfolio Mobile View Bugs Fixed and Profile Photo Add)
   }
 }
 </style>

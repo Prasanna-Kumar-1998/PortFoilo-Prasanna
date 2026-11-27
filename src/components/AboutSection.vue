@@ -84,6 +84,18 @@
             <span class="badge-pill badge-green">Open to Work</span>
           </div>
 
+<<<<<<< HEAD
+=======
+          <!-- Profile Photo Meta Row -->
+          <div class="sidebar-avatar-row">
+            <img :src="profileImg" alt="Prasanna Kumar J S" class="sidebar-avatar-img" />
+            <div class="sidebar-avatar-meta">
+              <span class="sidebar-name">{{ personalInfo.name }}</span>
+              <span class="sidebar-role">{{ personalInfo.role }}</span>
+            </div>
+          </div>
+
+>>>>>>> 7730c72 (fix:Prasanna Portfolio Mobile View Bugs Fixed and Profile Photo Add)
           <div class="details-list">
             <div class="detail-item">
               <span class="detail-label">Current Role</span>
@@ -149,6 +161,10 @@
 <script setup>
 import { personalInfo } from '../data/portfolioData'
 import BaseIcon from './BaseIcon.vue'
+<<<<<<< HEAD
+=======
+import profileImg from '../assets/profile.jpg'
+>>>>>>> 7730c72 (fix:Prasanna Portfolio Mobile View Bugs Fixed and Profile Photo Add)
 </script>
 
 <style scoped>
@@ -244,11 +260,61 @@ import BaseIcon from './BaseIcon.vue'
   display: flex;
   align-items: center;
   justify-content: space-between;
+<<<<<<< HEAD
   margin-bottom: 1.5rem;
+=======
+  margin-bottom: 1.25rem;
+>>>>>>> 7730c72 (fix:Prasanna Portfolio Mobile View Bugs Fixed and Profile Photo Add)
   padding-bottom: 1rem;
   border-bottom: 1px solid var(--border-color);
 }
 
+<<<<<<< HEAD
+=======
+.sidebar-avatar-row {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  padding: 0.65rem 0.85rem;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-sm);
+  margin-bottom: 1.25rem;
+}
+
+[data-theme='light'] .sidebar-avatar-row {
+  background: rgba(0, 0, 0, 0.02);
+}
+
+.sidebar-avatar-img {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center 15%;
+  border: 2px solid var(--accent-primary);
+  box-shadow: 0 4px 12px var(--accent-primary-glow);
+  flex-shrink: 0;
+}
+
+.sidebar-avatar-meta {
+  display: flex;
+  flex-direction: column;
+}
+
+.sidebar-name {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.sidebar-role {
+  font-size: 0.76rem;
+  color: var(--accent-primary);
+  font-weight: 600;
+}
+
+>>>>>>> 7730c72 (fix:Prasanna Portfolio Mobile View Bugs Fixed and Profile Photo Add)
 .sidebar-title {
   font-size: 1.2rem;
   font-weight: 700;

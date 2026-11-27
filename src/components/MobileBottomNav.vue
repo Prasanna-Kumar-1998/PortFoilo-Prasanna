@@ -29,7 +29,11 @@ defineProps({
 const emit = defineEmits(['open-resume'])
 
 const navItems = [
+<<<<<<< HEAD
   { id: 'hero', label: 'Home', icon: 'smartphone', href: '#hero' },
+=======
+  { id: 'hero', label: 'Home', icon: 'home', href: '#hero' },
+>>>>>>> 7730c72 (fix:Prasanna Portfolio Mobile View Bugs Fixed and Profile Photo Add)
   { id: 'experience', label: 'Experience', icon: 'briefcase', href: '#experience' },
   { id: 'skills', label: 'Skills', icon: 'cpu', href: '#skills' },
   { id: 'projects', label: 'Projects', icon: 'layout', href: '#projects' },

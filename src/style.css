@@ -88,6 +88,10 @@
 
 html {
   scroll-behavior: smooth;
+<<<<<<< HEAD
+=======
+  scroll-padding-top: 80px;
+>>>>>>> 7730c72 (fix:Prasanna Portfolio Mobile View Bugs Fixed and Profile Photo Add)
   font-size: 16px;
   -webkit-text-size-adjust: 100%;
 }
@@ -159,11 +163,55 @@ a {
 }
 
 @media (max-width: 768px) {
+<<<<<<< HEAD
   body {
     padding-bottom: 64px;
   }
   .section-wrapper {
     padding: 4rem 0;
+=======
+  html, body {
+    overflow-x: hidden;
+    width: 100%;
+  }
+  body {
+    padding-bottom: 0;
+  }
+  .container {
+    padding: 0 1.25rem;
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+  .section-wrapper {
+    padding: 3.5rem 0;
+  }
+  .section-header {
+    margin-bottom: 2rem;
+  }
+  .section-title {
+    font-size: 1.85rem;
+    line-height: 1.25;
+  }
+  .section-subtitle {
+    font-size: 0.95rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .container {
+    padding: 0 1.25rem;
+  }
+  .section-wrapper {
+    padding: 2.75rem 0;
+  }
+  .section-title {
+    font-size: 1.65rem;
+  }
+  .section-tag {
+    font-size: 0.75rem;
+    padding: 0.25rem 0.75rem;
+>>>>>>> 7730c72 (fix:Prasanna Portfolio Mobile View Bugs Fixed and Profile Photo Add)
   }
 }
 

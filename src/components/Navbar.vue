@@ -352,4 +352,40 @@ onUnmounted(() => {
     display: flex;
   }
 }
+<<<<<<< HEAD
+=======
+
+@media (max-width: 600px) {
+  .mobile-sim-btn {
+    display: none;
+  }
+  .navbar-inner {
+    gap: 0.5rem;
+  }
+  .brand-logo {
+    gap: 0.5rem;
+  }
+  .logo-box {
+    width: 34px;
+    height: 34px;
+    font-size: 0.95rem;
+  }
+  .brand-name {
+    font-size: 0.95rem;
+  }
+  .brand-role {
+    font-size: 0.7rem;
+  }
+  .icon-btn {
+    width: 34px;
+    height: 34px;
+  }
+}
+
+@media (max-width: 380px) {
+  .brand-role {
+    display: none;
+  }
+}
+>>>>>>> 7730c72 (fix:Prasanna Portfolio Mobile View Bugs Fixed and Profile Photo Add)
 </style>

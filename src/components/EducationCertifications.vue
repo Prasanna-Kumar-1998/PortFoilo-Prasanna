@@ -186,13 +186,20 @@ const activeView = ref('education')
   display: flex;
   justify-content: space-between;
   align-items: flex-start;
+<<<<<<< HEAD
   gap: 1.5rem;
   flex-wrap: wrap;
+=======
+  gap: 1.25rem;
+  width: 100%;
+  flex-wrap: nowrap;
+>>>>>>> 7730c72 (fix:Prasanna Portfolio Mobile View Bugs Fixed and Profile Photo Add)
 }
 
 .edu-title-group {
   display: flex;
   flex-direction: column;
+<<<<<<< HEAD
   gap: 0.25rem;
 }
 
@@ -200,6 +207,18 @@ const activeView = ref('education')
   font-size: 1.2rem;
   font-weight: 700;
   color: var(--text-primary);
+=======
+  gap: 0.35rem;
+  flex: 1;
+  min-width: 0;
+}
+
+.edu-degree {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  line-height: 1.35;
+>>>>>>> 7730c72 (fix:Prasanna Portfolio Mobile View Bugs Fixed and Profile Photo Add)
 }
 
 .edu-institution {
@@ -225,6 +244,11 @@ const activeView = ref('education')
   border: 1px solid rgba(16, 185, 129, 0.25);
   border-radius: var(--radius-sm);
   text-align: right;
+<<<<<<< HEAD
+=======
+  flex-shrink: 0;
+  min-width: 130px;
+>>>>>>> 7730c72 (fix:Prasanna Portfolio Mobile View Bugs Fixed and Profile Photo Add)
 }
 
 .score-label {
@@ -330,12 +354,30 @@ const activeView = ref('education')
 @media (max-width: 768px) {
   .edu-card {
     flex-direction: column;
+<<<<<<< HEAD
     padding: 1.5rem;
   }
   .edu-score-badge {
     align-items: flex-start;
     text-align: left;
     width: 100%;
+=======
+    padding: 1.35rem 1.15rem;
+    gap: 1rem;
+  }
+  .edu-header {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.85rem;
+  }
+  .edu-score-badge {
+    align-items: center;
+    flex-direction: row;
+    justify-content: space-between;
+    text-align: left;
+    width: 100%;
+    padding: 0.55rem 0.85rem;
+>>>>>>> 7730c72 (fix:Prasanna Portfolio Mobile View Bugs Fixed and Profile Photo Add)
   }
 }
 </style>
