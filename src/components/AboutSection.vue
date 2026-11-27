@@ -84,8 +84,6 @@
             <span class="badge-pill badge-green">Open to Work</span>
           </div>
 
-<<<<<<< HEAD
-=======
           <!-- Profile Photo Meta Row -->
           <div class="sidebar-avatar-row">
             <img :src="profileImg" alt="Prasanna Kumar J S" class="sidebar-avatar-img" />
@@ -95,7 +93,6 @@
             </div>
           </div>
 
->>>>>>> 7730c72 (fix:Prasanna Portfolio Mobile View Bugs Fixed and Profile Photo Add)
           <div class="details-list">
             <div class="detail-item">
               <span class="detail-label">Current Role</span>
@@ -161,10 +158,7 @@
 <script setup>
 import { personalInfo } from '../data/portfolioData'
 import BaseIcon from './BaseIcon.vue'
-<<<<<<< HEAD
-=======
 import profileImg from '../assets/profile.jpg'
->>>>>>> 7730c72 (fix:Prasanna Portfolio Mobile View Bugs Fixed and Profile Photo Add)
 </script>
 
 <style scoped>
@@ -260,17 +254,11 @@ import profileImg from '../assets/profile.jpg'
   display: flex;
   align-items: center;
   justify-content: space-between;
-<<<<<<< HEAD
-  margin-bottom: 1.5rem;
-=======
   margin-bottom: 1.25rem;
->>>>>>> 7730c72 (fix:Prasanna Portfolio Mobile View Bugs Fixed and Profile Photo Add)
   padding-bottom: 1rem;
   border-bottom: 1px solid var(--border-color);
 }
 
-<<<<<<< HEAD
-=======
 .sidebar-avatar-row {
   display: flex;
   align-items: center;
@@ -314,7 +302,6 @@ import profileImg from '../assets/profile.jpg'
   font-weight: 600;
 }
 
->>>>>>> 7730c72 (fix:Prasanna Portfolio Mobile View Bugs Fixed and Profile Photo Add)
 .sidebar-title {
   font-size: 1.2rem;
   font-weight: 700;

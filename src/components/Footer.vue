@@ -306,11 +306,6 @@ onUnmounted(() => {
 }
 
 @media (max-width: 800px) {
-<<<<<<< HEAD
-  .footer-top {
-    grid-template-columns: 1fr;
-    gap: 2rem;
-=======
   .footer {
     padding: 3.5rem 0 calc(95px + env(safe-area-inset-bottom, 0px)) 0;
   }
@@ -339,7 +334,6 @@ onUnmounted(() => {
     right: 1.25rem;
     width: 40px;
     height: 40px;
->>>>>>> 7730c72 (fix:Prasanna Portfolio Mobile View Bugs Fixed and Profile Photo Add)
   }
 }
 </style>

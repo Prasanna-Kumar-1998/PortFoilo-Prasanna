@@ -41,13 +41,9 @@
           <!-- App Top Bar -->
           <div class="app-header">
             <div class="app-brand">
-<<<<<<< HEAD
-              <div class="brand-avatar">PK</div>
-=======
               <div class="brand-avatar">
                 <img :src="profileImg" alt="Prasanna" class="brand-avatar-img" />
               </div>
->>>>>>> 7730c72 (fix:Prasanna Portfolio Mobile View Bugs Fixed and Profile Photo Add)
               <div class="app-header-text">
                 <span class="app-header-title">{{ tabTitles[activeTab] }}</span>
                 <span class="app-header-sub">Prasanna Kumar J S</span>
@@ -63,12 +59,9 @@
             <!-- TAB: HOME -->
             <div v-if="activeTab === 'home'" class="tab-pane">
               <div class="app-hero-card">
-<<<<<<< HEAD
-=======
                 <div class="app-avatar-center">
                   <img :src="profileImg" alt="Prasanna Kumar" class="app-avatar-img-hero" />
                 </div>
->>>>>>> 7730c72 (fix:Prasanna Portfolio Mobile View Bugs Fixed and Profile Photo Add)
                 <div class="app-status-badge">
                   <span class="app-pulse-dot"></span>
                   <span>Notice Period • Available to Join</span>
@@ -299,10 +292,7 @@
 import { ref } from 'vue'
 import { personalInfo, stats, experienceData, skillsCategories, projectsData } from '../data/portfolioData'
 import BaseIcon from './BaseIcon.vue'
-<<<<<<< HEAD
-=======
 import profileImg from '../assets/profile.jpg'
->>>>>>> 7730c72 (fix:Prasanna Portfolio Mobile View Bugs Fixed and Profile Photo Add)
 
 defineProps({
   isOpen: {
@@ -468,16 +458,6 @@ const tabTitles = {
 .brand-avatar {
   width: 32px;
   height: 32px;
-<<<<<<< HEAD
-  border-radius: 8px;
-  background: linear-gradient(135deg, #10b981, #059669);
-  color: #ffffff;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-weight: 800;
-  font-size: 0.85rem;
-=======
   border-radius: 50%;
   overflow: hidden;
   border: 1.5px solid var(--accent-primary);
@@ -508,7 +488,6 @@ const tabTitles = {
   object-position: center 15%;
   border: 2px solid var(--accent-primary);
   box-shadow: 0 4px 14px var(--accent-primary-glow);
->>>>>>> 7730c72 (fix:Prasanna Portfolio Mobile View Bugs Fixed and Profile Photo Add)
 }
 
 .app-header-text {

@@ -24,11 +24,7 @@ import { stats } from '../data/portfolioData'
 
 <style scoped>
 .stats-bar-wrapper {
-<<<<<<< HEAD
-  margin-top: -2rem;
-=======
   margin-top: -1.5rem;
->>>>>>> 7730c72 (fix:Prasanna Portfolio Mobile View Bugs Fixed and Profile Photo Add)
   margin-bottom: 3rem;
   position: relative;
   z-index: 10;
@@ -37,13 +33,8 @@ import { stats } from '../data/portfolioData'
 .stats-grid {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
-<<<<<<< HEAD
-  padding: 1.75rem 2rem;
-  gap: 1.5rem;
-=======
   padding: 1.5rem 1.75rem;
   gap: 1.25rem;
->>>>>>> 7730c72 (fix:Prasanna Portfolio Mobile View Bugs Fixed and Profile Photo Add)
   background: var(--bg-card);
 }
 
@@ -58,11 +49,7 @@ import { stats } from '../data/portfolioData'
 .stat-item:not(:last-child)::after {
   content: '';
   position: absolute;
-<<<<<<< HEAD
-  right: -0.75rem;
-=======
   right: -0.65rem;
->>>>>>> 7730c72 (fix:Prasanna Portfolio Mobile View Bugs Fixed and Profile Photo Add)
   top: 15%;
   height: 70%;
   width: 1px;
@@ -90,23 +77,13 @@ import { stats } from '../data/portfolioData'
 }
 
 .stat-label {
-<<<<<<< HEAD
-  font-size: 0.85rem;
-=======
   font-size: 0.825rem;
->>>>>>> 7730c72 (fix:Prasanna Portfolio Mobile View Bugs Fixed and Profile Photo Add)
   color: var(--text-muted);
   font-weight: 500;
   max-width: 180px;
 }
 
 @media (max-width: 900px) {
-<<<<<<< HEAD
-  .stats-grid {
-    grid-template-columns: repeat(2, 1fr);
-    gap: 2rem;
-  }
-=======
   .stats-bar-wrapper {
     margin-top: 0;
     margin-bottom: 2.5rem;
@@ -118,22 +95,11 @@ import { stats } from '../data/portfolioData'
     padding: 1.25rem 1.5rem;
   }
 
->>>>>>> 7730c72 (fix:Prasanna Portfolio Mobile View Bugs Fixed and Profile Photo Add)
   .stat-item:nth-child(2)::after {
     display: none;
   }
 }
 
-<<<<<<< HEAD
-@media (max-width: 500px) {
-  .stats-grid {
-    grid-template-columns: 1fr;
-    gap: 1.5rem;
-  }
-  .stat-item::after {
-    display: none !important;
-  }
-=======
 @media (max-width: 600px) {
   .stats-bar-wrapper {
     margin-top: 0.5rem;
@@ -179,6 +145,5 @@ import { stats } from '../data/portfolioData'
     line-height: 1.3;
     max-width: 100%;
   }
->>>>>>> 7730c72 (fix:Prasanna Portfolio Mobile View Bugs Fixed and Profile Photo Add)
 }
 </style>

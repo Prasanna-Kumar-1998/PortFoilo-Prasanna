@@ -352,8 +352,6 @@ onUnmounted(() => {
     display: flex;
   }
 }
-<<<<<<< HEAD
-=======
 
 @media (max-width: 600px) {
   .mobile-sim-btn {
@@ -387,5 +385,4 @@ onUnmounted(() => {
     display: none;
   }
 }
->>>>>>> 7730c72 (fix:Prasanna Portfolio Mobile View Bugs Fixed and Profile Photo Add)
 </style>
