@@ -120,16 +120,22 @@
               <span class="code-prop">company:</span> <span class="code-string">"Flattrade Broking Pvt Ltd"</span>,
             </div>
             <div class="code-line indent">
-              <span class="code-prop">frontend:</span> [<span class="code-string">"Vue.js"</span>, <span class="code-string">"TypeScript"</span>],
+              <span class="code-prop">domain:</span> <span class="code-string">"FinTech / Trading Applications"</span>,
+            </div>
+            <div class="code-line indent">
+              <span class="code-prop">frontend:</span> [<span class="code-string">"Vue.js"</span>, <span class="code-string">"TypeScript"</span>, <span class="code-string">"HTML5/CSS3"</span>],
             </div>
             <div class="code-line indent">
               <span class="code-prop">mobile:</span> [<span class="code-string">"Flutter"</span>, <span class="code-string">"Dart"</span>],
             </div>
             <div class="code-line indent">
-              <span class="code-prop">backend:</span> [<span class="code-string">"Golang"</span>, <span class="code-string">"MariaDB"</span>, <span class="code-string">"GORM"</span>],
+              <span class="code-prop">backend:</span> [<span class="code-string">"Golang"</span>, <span class="code-string">"GORM"</span>, <span class="code-string">"REST APIs"</span>],
             </div>
             <div class="code-line indent">
-              <span class="code-prop">specialty:</span> <span class="code-string">"Trading & KYC Systems"</span>,
+              <span class="code-prop">database:</span> [<span class="code-string">"MariaDB"</span>, <span class="code-string">"SQL"</span>, <span class="code-string">"Oracle"</span>],
+            </div>
+            <div class="code-line indent">
+              <span class="code-prop">specialization:</span> <span class="code-string">"KYC Onboarding & KRA Integrations"</span>,
             </div>
             <div class="code-line indent">
               <span class="code-prop">status:</span> <span class="code-highlight-text">"Notice Period • Ready to Join"</span>
