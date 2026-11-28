@@ -12,8 +12,6 @@
     class="base-icon"
     :class="[`icon-${name}`]"
   >
-    <!-- Code -->
-    <path v-if="name === 'code'" d="m16 18 6-6-6-6M8 6l-6 6 6 6" />
     <!-- Home -->
     <template v-if="name === 'home'">
       <path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />

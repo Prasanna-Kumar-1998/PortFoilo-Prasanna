@@ -68,7 +68,7 @@
 
           <a :href="`mailto:${personalInfo.email}`" class="chip chip-interactive" title="Send Email">
             <BaseIcon name="mail" :size="15" />
-            <span class="chip-text">Email Me</span>
+            <span class="chip-text">{{ personalInfo.email }}</span>
           </a>
 
           <a :href="`tel:${personalInfo.phone.replace(/[^0-9+]/g, '')}`" class="chip chip-interactive" title="Call">

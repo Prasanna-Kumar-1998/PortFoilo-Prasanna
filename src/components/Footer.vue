@@ -307,7 +307,7 @@ onUnmounted(() => {
 
 @media (max-width: 800px) {
   .footer {
-    padding: 3.5rem 0 calc(95px + env(safe-area-inset-bottom, 0px)) 0;
+    padding: 3.5rem 0 2rem 0;
   }
 
   .footer-top {
@@ -327,6 +327,12 @@ onUnmounted(() => {
     text-align: center;
     gap: 0.85rem;
     padding-top: 1.5rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .footer {
+    padding-bottom: calc(80px + env(safe-area-inset-bottom, 0px));
   }
 
   .back-to-top {

@@ -165,7 +165,7 @@ a {
     width: 100%;
   }
   body {
-    padding-bottom: 0;
+    padding-bottom: calc(64px + env(safe-area-inset-bottom, 0px));
   }
   .container {
     padding: 0 1.25rem;
@@ -499,3 +499,32 @@ textarea.form-control {
     display: none !important;
   }
 }
+
+
+/* Mobile Responsive Overrides - Final Priority */
+@media (max-width: 768px) {
+  .section-header {
+    margin-bottom: 2rem;
+  }
+
+  .section-title {
+    font-size: 1.85rem;
+    line-height: 1.25;
+  }
+
+  .section-subtitle {
+    font-size: 0.95rem;
+  }
+
+  .section-tag {
+    font-size: 0.75rem;
+    padding: 0.25rem 0.75rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .section-title {
+    font-size: 1.65rem;
+  }
+}
+
