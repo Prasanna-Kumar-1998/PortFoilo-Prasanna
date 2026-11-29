@@ -1,3 +1,4 @@
+<!-- eslint-disable vue/multi-word-component-names -->
 <template>
   <section id="hero" class="hero-section">
     <!-- Ambient Glow Orbs -->
@@ -13,6 +14,9 @@
               :src="profileImg" 
               alt="Prasanna Kumar J S" 
               class="hero-avatar-img"
+              width="130"
+              height="130"
+              loading="eager"
             />
           </div>
           <div class="avatar-status-badge" title="Active & Ready to Join">
@@ -49,7 +53,7 @@
             <BaseIcon name="layout" :size="17" />
             <span>Explore Projects</span>
           </a>
-          <button class="btn btn-secondary cta-btn" @click="$emit('open-resume')">
+          <button type="button" class="btn btn-secondary cta-btn" @click="handleOpenResume">
             <BaseIcon name="file-text" :size="17" />
             <span>View Resume</span>
           </button>
@@ -66,12 +70,12 @@
             <span class="chip-text">Chennai, India</span>
           </div>
 
-          <a :href="`mailto:${personalInfo.email}`" class="chip chip-interactive" title="Send Email">
+          <a :href="emailLink" class="chip chip-interactive" title="Send Email">
             <BaseIcon name="mail" :size="15" />
             <span class="chip-text">{{ personalInfo.email }}</span>
           </a>
 
-          <a :href="`tel:${personalInfo.phone.replace(/[^0-9+]/g, '')}`" class="chip chip-interactive" title="Call">
+          <a :href="phoneLink" class="chip chip-interactive" title="Call">
             <BaseIcon name="phone" :size="15" />
             <span class="chip-text">{{ personalInfo.phone }}</span>
           </a>
@@ -183,7 +187,18 @@ import { personalInfo } from '../data/portfolioData'
 import BaseIcon from './BaseIcon.vue'
 import profileImg from '../assets/profile.jpg'
 
-defineEmits(['open-resume'])
+defineOptions({
+  name: 'HeroSection'
+})
+
+const emit = defineEmits(['open-resume'])
+
+const emailLink = `mailto:${personalInfo.email}`
+const phoneLink = `tel:${personalInfo.phone.replace(/[^0-9+]/g, '')}`
+
+function handleOpenResume() {
+  emit('open-resume')
+}
 </script>
 
 <style scoped>
@@ -281,9 +296,15 @@ defineEmits(['open-resume'])
 }
 
 @keyframes pulseDot {
-  0% { box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.7); }
-  70% { box-shadow: 0 0 0 6px rgba(16, 185, 129, 0); }
-  100% { box-shadow: 0 0 0 0 rgba(16, 185, 129, 0); }
+  0% {
+    box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.7);
+  }
+  70% {
+    box-shadow: 0 0 0 6px rgba(16, 185, 129, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(16, 185, 129, 0);
+  }
 }
 
 /* Status Pill */
@@ -311,9 +332,18 @@ defineEmits(['open-resume'])
 }
 
 @keyframes pulse {
-  0% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.7); }
-  70% { transform: scale(1.1); box-shadow: 0 0 0 8px rgba(16, 185, 129, 0); }
-  100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(16, 185, 129, 0); }
+  0% {
+    transform: scale(0.95);
+    box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.7);
+  }
+  70% {
+    transform: scale(1.1);
+    box-shadow: 0 0 0 8px rgba(16, 185, 129, 0);
+  }
+  100% {
+    transform: scale(0.95);
+    box-shadow: 0 0 0 0 rgba(16, 185, 129, 0);
+  }
 }
 
 .status-text {
@@ -351,6 +381,10 @@ defineEmits(['open-resume'])
 
 .role-highlight {
   color: var(--accent-primary);
+}
+
+.role-divider {
+  color: var(--text-muted);
 }
 
 .hero-bio {
@@ -452,9 +486,18 @@ defineEmits(['open-resume'])
   height: 11px;
   border-radius: 50%;
 }
-.dot-red { background: #ef4444; }
-.dot-yellow { background: #f59e0b; }
-.dot-green { background: #10b981; }
+
+.dot-red {
+  background: #ef4444;
+}
+
+.dot-yellow {
+  background: #f59e0b;
+}
+
+.dot-green {
+  background: #10b981;
+}
 
 .terminal-title {
   font-size: 0.78rem;
@@ -485,14 +528,42 @@ defineEmits(['open-resume'])
   padding-left: 1.25rem;
 }
 
-.code-comment { color: #64748b; font-style: italic; }
-.code-keyword { color: #f43f5e; font-weight: 600; }
-.code-var { color: #38bdf8; }
-.code-prop { color: #94a3b8; }
-.code-string { color: #34d399; }
-.code-highlight-text { color: #fbbf24; font-weight: 600; }
-.code-prompt { color: #10b981; font-weight: bold; margin-right: 0.35rem; }
-.code-cmd { color: #60a5fa; }
+.code-comment {
+  color: #64748b;
+  font-style: italic;
+}
+
+.code-keyword {
+  color: #f43f5e;
+  font-weight: 600;
+}
+
+.code-var {
+  color: #38bdf8;
+}
+
+.code-prop {
+  color: #94a3b8;
+}
+
+.code-string {
+  color: #34d399;
+}
+
+.code-highlight-text {
+  color: #fbbf24;
+  font-weight: 600;
+}
+
+.code-prompt {
+  color: #10b981;
+  font-weight: bold;
+  margin-right: 0.35rem;
+}
+
+.code-cmd {
+  color: #60a5fa;
+}
 
 .terminal-cursor-line {
   margin-top: 0.65rem;
@@ -510,7 +581,9 @@ defineEmits(['open-resume'])
 }
 
 @keyframes blink {
-  50% { opacity: 0; }
+  50% {
+    opacity: 0;
+  }
 }
 
 .terminal-footer {
