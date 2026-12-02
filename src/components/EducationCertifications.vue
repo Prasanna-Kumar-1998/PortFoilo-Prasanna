@@ -186,20 +186,24 @@ const activeView = ref('education')
   display: flex;
   justify-content: space-between;
   align-items: flex-start;
-  gap: 1.5rem;
-  flex-wrap: wrap;
+  gap: 1.25rem;
+  width: 100%;
+  flex-wrap: nowrap;
 }
 
 .edu-title-group {
   display: flex;
   flex-direction: column;
-  gap: 0.25rem;
+  gap: 0.35rem;
+  flex: 1;
+  min-width: 0;
 }
 
 .edu-degree {
-  font-size: 1.2rem;
+  font-size: 1.15rem;
   font-weight: 700;
   color: var(--text-primary);
+  line-height: 1.35;
 }
 
 .edu-institution {
@@ -225,6 +229,8 @@ const activeView = ref('education')
   border: 1px solid rgba(16, 185, 129, 0.25);
   border-radius: var(--radius-sm);
   text-align: right;
+  flex-shrink: 0;
+  min-width: 130px;
 }
 
 .score-label {
@@ -330,12 +336,21 @@ const activeView = ref('education')
 @media (max-width: 768px) {
   .edu-card {
     flex-direction: column;
-    padding: 1.5rem;
+    padding: 1.35rem 1.15rem;
+    gap: 1rem;
+  }
+  .edu-header {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.85rem;
   }
   .edu-score-badge {
-    align-items: flex-start;
+    align-items: center;
+    flex-direction: row;
+    justify-content: space-between;
     text-align: left;
     width: 100%;
+    padding: 0.55rem 0.85rem;
   }
 }
 </style>

@@ -1,3 +1,4 @@
+<!-- eslint-disable vue/multi-word-component-names -->
 <template>
   <footer class="footer">
     <div class="container footer-inner">
@@ -34,7 +35,7 @@
           <span class="footer-group-title">Connect</span>
           <div class="footer-socials">
             <a 
-              :href="`https://${personalInfo.linkedin}`" 
+              :href="linkedinLink" 
               target="_blank" 
               rel="noopener noreferrer"
               class="social-link"
@@ -45,7 +46,7 @@
             </a>
 
             <a 
-              :href="`mailto:${personalInfo.email}`" 
+              :href="emailLink" 
               class="social-link"
               title="Email"
             >
@@ -54,7 +55,7 @@
             </a>
 
             <a 
-              :href="`tel:${personalInfo.phone.replace(/[^0-9+]/g, '')}`" 
+              :href="phoneLink" 
               class="social-link"
               title="Phone"
             >
@@ -86,6 +87,7 @@
     <transition name="fade">
       <button 
         v-if="showBackToTop" 
+        type="button"
         class="back-to-top" 
         @click="scrollToTop" 
         aria-label="Back to Top"
@@ -101,8 +103,18 @@ import { ref, onMounted, onUnmounted } from 'vue'
 import { personalInfo } from '../data/portfolioData'
 import BaseIcon from './BaseIcon.vue'
 
+defineOptions({
+  name: 'FooterSection'
+})
+
 const currentYear = new Date().getFullYear()
 const showBackToTop = ref(false)
+
+const emailLink = `mailto:${personalInfo.email}`
+const phoneLink = `tel:${personalInfo.phone.replace(/[^0-9+]/g, '')}`
+const linkedinLink = personalInfo.linkedin.startsWith('http')
+  ? personalInfo.linkedin
+  : `https://${personalInfo.linkedin}`
 
 function checkScroll() {
   showBackToTop.value = window.scrollY > 400
@@ -116,7 +128,7 @@ function scrollToTop() {
 }
 
 onMounted(() => {
-  window.addEventListener('scroll', checkScroll)
+  window.addEventListener('scroll', checkScroll, { passive: true })
 })
 
 onUnmounted(() => {
@@ -305,10 +317,35 @@ onUnmounted(() => {
   transform: translateY(10px);
 }
 
-@media (max-width: 800px) {
+@media (max-width: 768px) {
+  .footer {
+    padding: 3.5rem 0 2rem 0;
+  }
+
   .footer-top {
     grid-template-columns: 1fr;
     gap: 2rem;
+    margin-bottom: 2.25rem;
+  }
+
+  .brand-tagline {
+    max-width: 100%;
+    font-size: 0.875rem;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 0.85rem;
+    padding-top: 1.5rem;
+  }
+
+  .back-to-top {
+    bottom: calc(75px + env(safe-area-inset-bottom, 0px));
+    right: 1.25rem;
+    width: 40px;
+    height: 40px;
   }
 }
 </style>

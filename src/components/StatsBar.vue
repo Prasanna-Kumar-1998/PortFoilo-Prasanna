@@ -24,7 +24,7 @@ import { stats } from '../data/portfolioData'
 
 <style scoped>
 .stats-bar-wrapper {
-  margin-top: -2rem;
+  margin-top: -1.5rem;
   margin-bottom: 3rem;
   position: relative;
   z-index: 10;
@@ -33,8 +33,8 @@ import { stats } from '../data/portfolioData'
 .stats-grid {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
-  padding: 1.75rem 2rem;
-  gap: 1.5rem;
+  padding: 1.5rem 1.75rem;
+  gap: 1.25rem;
   background: var(--bg-card);
 }
 
@@ -49,7 +49,7 @@ import { stats } from '../data/portfolioData'
 .stat-item:not(:last-child)::after {
   content: '';
   position: absolute;
-  right: -0.75rem;
+  right: -0.65rem;
   top: 15%;
   height: 70%;
   width: 1px;
@@ -77,29 +77,73 @@ import { stats } from '../data/portfolioData'
 }
 
 .stat-label {
-  font-size: 0.85rem;
+  font-size: 0.825rem;
   color: var(--text-muted);
   font-weight: 500;
   max-width: 180px;
 }
 
 @media (max-width: 900px) {
+  .stats-bar-wrapper {
+    margin-top: 0;
+    margin-bottom: 2.5rem;
+  }
+
   .stats-grid {
     grid-template-columns: repeat(2, 1fr);
-    gap: 2rem;
+    gap: 1.25rem;
+    padding: 1.25rem 1.5rem;
   }
+
   .stat-item:nth-child(2)::after {
     display: none;
   }
 }
 
-@media (max-width: 500px) {
-  .stats-grid {
-    grid-template-columns: 1fr;
-    gap: 1.5rem;
+@media (max-width: 600px) {
+  .stats-bar-wrapper {
+    margin-top: 0.5rem;
+    margin-bottom: 2rem;
   }
+
+  .stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.75rem;
+    padding: 0.85rem;
+    border-radius: var(--radius-md);
+    box-sizing: border-box;
+    width: 100%;
+  }
+
+  .stat-item {
+    min-width: 0;
+    box-sizing: border-box;
+    padding: 0.75rem 0.5rem;
+    background: rgba(255, 255, 255, 0.02);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-sm);
+  }
+
+  [data-theme='light'] .stat-item {
+    background: rgba(0, 0, 0, 0.02);
+  }
+
   .stat-item::after {
     display: none !important;
+  }
+
+  .stat-value {
+    font-size: 1.65rem;
+  }
+
+  .stat-unit {
+    font-size: 0.75rem;
+  }
+
+  .stat-label {
+    font-size: 0.72rem;
+    line-height: 1.3;
+    max-width: 100%;
   }
 }
 </style>

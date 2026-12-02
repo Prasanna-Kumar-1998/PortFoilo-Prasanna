@@ -12,8 +12,14 @@
     class="base-icon"
     :class="[`icon-${name}`]"
   >
+    <!-- Home -->
+    <template v-if="name === 'home'">
+      <path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
+      <polyline points="9 22 9 12 15 12 15 22" />
+    </template>
+
     <!-- Code -->
-    <path v-if="name === 'code'" d="m16 18 6-6-6-6M8 6l-6 6 6 6" />
+    <path v-else-if="name === 'code'" d="m16 18 6-6-6-6M8 6l-6 6 6 6" />
 
     <!-- Smartphone / Mobile -->
     <template v-else-if="name === 'smartphone'">

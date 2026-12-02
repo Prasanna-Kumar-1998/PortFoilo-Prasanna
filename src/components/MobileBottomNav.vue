@@ -29,7 +29,7 @@ defineProps({
 const emit = defineEmits(['open-resume'])
 
 const navItems = [
-  { id: 'hero', label: 'Home', icon: 'smartphone', href: '#hero' },
+  { id: 'hero', label: 'Home', icon: 'home', href: '#hero' },
   { id: 'experience', label: 'Experience', icon: 'briefcase', href: '#experience' },
   { id: 'skills', label: 'Skills', icon: 'cpu', href: '#skills' },
   { id: 'projects', label: 'Projects', icon: 'layout', href: '#projects' },
