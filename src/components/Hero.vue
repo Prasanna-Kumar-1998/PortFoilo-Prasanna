@@ -65,9 +65,9 @@
 
         <!-- Quick Contact Info Chips (Equal 2x2 grid on mobile) -->
         <div class="contact-chips">
-          <div class="chip" title="Location: Chennai, Tamil Nadu, India">
+          <div class="chip" :title="`Location: ${personalInfo.location}`">
             <BaseIcon name="map-pin" :size="15" />
-            <span class="chip-text">Chennai, India</span>
+            <span class="chip-text">{{ personalInfo.location }}</span>
           </div>
 
           <a :href="emailLink" class="chip chip-interactive" title="Send Email">
@@ -81,7 +81,9 @@
           </a>
 
           <a 
-            :href="`https://${personalInfo.linkedin}`" 
+            :href="personalInfo.linkedin.startsWith('http') 
+              ? personalInfo.linkedin 
+              : `https://${personalInfo.linkedin}`" 
             target="_blank" 
             rel="noopener noreferrer" 
             class="chip chip-interactive"

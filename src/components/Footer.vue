@@ -112,7 +112,9 @@ const showBackToTop = ref(false)
 
 const emailLink = `mailto:${personalInfo.email}`
 const phoneLink = `tel:${personalInfo.phone.replace(/[^0-9+]/g, '')}`
-const linkedinLink = `https://${personalInfo.linkedin}`
+const linkedinLink = personalInfo.linkedin.startsWith('http')
+  ? personalInfo.linkedin
+  : `https://${personalInfo.linkedin}`
 
 function checkScroll() {
   showBackToTop.value = window.scrollY > 400
@@ -317,7 +319,7 @@ onUnmounted(() => {
 
 @media (max-width: 768px) {
   .footer {
-    padding: 3.5rem 0 calc(80px + env(safe-area-inset-bottom, 0px)) 0;
+    padding: 3.5rem 0 2rem 0;
   }
 
   .footer-top {
